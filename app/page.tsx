@@ -40,13 +40,13 @@ export default function Accueil() {
         </section>
 
         <section className="accueil-section accueil-section-compact">
-          <h2 className="accueil-section-title">Concrètement ?</h2>
+          <h2 className="accueil-section-title">Concrètement, cet outil vous permet de :</h2>
           <ul className="accueil-puces">
-            <li>Choisissez un pays parmi de nombreuses destinations pour accéder aux plateformes de stages.</li>
-            <li>Génération de lettre de motivation personnalisée : modifiable avant enregistrement.</li>
-            <li>Si vous n&apos;avez pas encore de CV, quelques outils gratuits sont proposés sur la page de l&apos;outil (liste non exhaustive).</li>
-            <li>Gain de temps : recherche sur plateformes de chaque pays + CV + lettre + téléchargement au même endroit.</li>
-            <li>Gratuit, sans inscription, sans engagement.</li>
+            <li>Rechercher des stages par pays sur plusieurs plateformes.</li>
+            <li>Générer une lettre de motivation personnalisée (modifiable).</li>
+            <li>Créer ou déposer votre CV (quelques liens utiles sont proposés dans l&apos;outil – liste non exhaustive).</li>
+            <li>Obtenir un dossier complet prêt à envoyer.</li>
+            <li>Gagner du temps, sans inscription ni engagement.</li>
           </ul>
         </section>
 
@@ -61,7 +61,7 @@ export default function Accueil() {
         </section>
 
         <section className="accueil-section">
-          <h2 className="accueil-section-title">Ressources gratuites pour bien commencer</h2>
+          <h2 className="accueil-section-title">Outils gratuits pour créer un CV ou trouver un stage (exemples, liste non exhaustive)</h2>
           <div className="accueil-ressources">
             <div className="accueil-ressources-block">
               <h3 className="accueil-ressources-subtitle">Créer un CV gratuitement : sites fonctionnels à titre d&apos;exemple, mais d&apos;autres sites existent.</h3>
@@ -85,15 +85,17 @@ export default function Accueil() {
               </ul>
             </div>
           </div>
-          <p className="accueil-externe-mention">Plateformes externes – non affilié – listes non exhaustives.</p>
+          <p className="accueil-externe-mention">Plateformes externes – non affilié.</p>
         </section>
 
-        <p className="accueil-reassurance">
-          Gratuit · Sans inscription · Aucune donnée personnelle stockée
-        </p>
-        <p className="accueil-copyright">
-          © 2026 Trouver mon stage. Tous droits réservés.
-        </p>
+        <footer className="accueil-footer">
+          <p className="accueil-reassurance">
+            Aucune donnée n&apos;est stockée, tout reste sur votre appareil.
+          </p>
+          <p className="accueil-copyright">
+            © 2026 Trouver mon stage. Tous droits réservés.
+          </p>
+        </footer>
       </div>
     </div>
   );
