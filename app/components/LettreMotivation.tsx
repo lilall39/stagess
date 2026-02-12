@@ -23,7 +23,7 @@ function suggererMots(poste: string): string[] {
     const ok = typeof pattern === "string" ? p.includes(pattern.toLowerCase()) : pattern.test(poste);
     if (ok) collectes.push(...mots);
   }
-  const uniques = [...new Set(collectes)];
+  const uniques = Array.from(new Set(collectes));
   return uniques.slice(0, 8);
 }
 
