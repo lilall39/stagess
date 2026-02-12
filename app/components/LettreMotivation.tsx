@@ -106,7 +106,7 @@ function prepDe(form: string): string {
 }
 
 function construireParagrapheCompetences(mots: string[]): string {
-  const uniques = [...new Set(mots.map((m) => m.trim().toLowerCase()).filter((m) => m.length > 1))];
+  const uniques = Array.from(new Set(mots.map((m) => m.trim().toLowerCase()).filter((m) => m.length > 1)));
   const ignorables = new Set(["le", "la", "les", "un", "une", "des", "et", "ou", "en", "du", "de"]);
   const filtres = uniques.filter((m) => !ignorables.has(m) && !/^(pratiquer|travailler|faire|avoir|être|etre)/.test(m));
 
