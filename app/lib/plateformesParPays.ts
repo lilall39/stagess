@@ -454,9 +454,9 @@ export function getPlateformesPourPays(code: string): Plateforme[] {
   const pays = list && list.length > 0
     ? list
     : [
-        { nom: "LinkedIn Jobs", getUrl: (q) => linkedIn(q) },
-        { nom: "Indeed", getUrl: (q) => indeed("", q) },
-        { nom: "Glassdoor", getUrl: (q) => glassdoor(q) },
+        { nom: "LinkedIn Jobs", getUrl: (q: string) => linkedIn(q) },
+        { nom: "Indeed", getUrl: (q: string) => indeed("", q) },
+        { nom: "Glassdoor", getUrl: (q: string) => glassdoor(q) },
       ];
   return [...pays, ...PLATEFORMES_INTERNATIONAL];
 }
